@@ -58,3 +58,4 @@ VoiceChatModal_before_patch.txt
 # ─── IDE & tools ───────────────────────────────────────────
 .antigravityignore
 .trunk
+config.bat
